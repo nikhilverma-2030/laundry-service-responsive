@@ -1,0 +1,147 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: arial ;
+}
+.navbar{
+    display: flex;
+    padding: 15px;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.menu a{
+   padding: 8px;
+   text-decoration: none;
+   color: #444;
+}
+button{
+    padding: 10px 20px;
+    border-style: none;
+    color:#00a8b5;
+    background: #e2f0f3;
+    border-radius: 8px;
+}
+.content{
+    display: flex;
+    height: 90vh;
+    justify-content: space-around;
+    background-color: #e0e7e8;
+}
+#left{
+    flex-basis: 40%;
+    margin-top: 50px;
+    margin-left: 50px;
+    padding: 20px;
+}
+#left h1{
+    color: #444;
+    font-size: 40px;
+}
+#left span{
+    color: #00a8b5;
+}
+#left p{
+    margin-top: 20px;
+    color: gray ;
+}
+#btns{
+    margin-top: 20px;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    border-style: none;
+    border-radius: 8px;
+    color: white;
+    background-color: #00a8b5 ;
+}
+#right{
+    flex-basis: 40%;
+    margin-top: 50px;
+}
+#right img{
+    width: 500px;
+    margin-top: 50px;
+    margin-left: 30px;
+}
+/* For mobile screen size */
+@media only screen and (max-width: 600px) {
+    .menu{
+        display: none;
+    }
+    .logo{
+        font-size: 20px;
+    }
+    .content{
+        display: flex;
+        gap: 20px;
+        height: 90vh;
+        flex-direction: column;
+    }
+    #left{
+        height: 30%;
+        margin: 20px;
+        padding: 0px;
+    }
+    #left h1{
+        font-size: 22px;
+    }
+    #left p{
+        margin-top: 10px;
+        font-size: 10px;
+    }
+    #btns{
+        margin-top: 10px;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    #right{
+        margin-top: 20px;
+        padding: 0;
+    }
+    #right img{
+        width: 100%;
+    }
+}
+/* For tablets screen size */
+@media only screen and (max-width: 992px){
+  
+    .content{
+        display: flex;
+        gap: 20px;
+    }
+    .logo{
+        font-size: 1.2rem;
+    }
+    .menu a{
+        font-size: 14px;
+    }
+    button{
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    #left{
+        margin: 20px;
+        flex-basis: 50%;
+    }
+    #left h1{
+        font-size: 32px;
+    }
+    #right{
+        flex-basis: 50%;
+        margin: 0px;
+    }
+    #right img{
+        margin: 0px;
+        width: 100%;
+    }
+}
